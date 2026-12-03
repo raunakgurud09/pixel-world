@@ -1,0 +1,97 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #060920;
+  font-family: 'Silkscreen', monospace;
+  color: #f4f4f4;
+  user-select: none;
+}
+
+#world {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  /* The canvas is tiny (e.g. 384x216); this keeps scaled pixels crisp. */
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  cursor: pointer;
+}
+
+#title {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-shadow: 3px 3px 0 #1a1c2c;
+  pointer-events: none;
+}
+#title h1 {
+  font-size: clamp(36px, 8vw, 96px);
+  margin: 0;
+  color: #ffcd75;
+  letter-spacing: 4px;
+}
+#title .controls {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 18px;
+  max-width: 760px;
+  padding: 0 16px;
+  font-size: 13px;
+  color: #c9d6e3;
+}
+#title .controls b { color: #73eff7; font-weight: normal; }
+
+.blink { animation: blink 1s steps(1) infinite; font-size: 18px; margin: 0; }
+@keyframes blink { 50% { opacity: 0; } }
+
+#hud {
+  position: fixed;
+  left: 16px;
+  top: 14px;
+  right: 16px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 13px;
+  text-shadow: 2px 2px 0 #1a1c2c;
+  pointer-events: none;
+}
+#compass { text-align: right; color: #ffcd75; }
+#info span { color: #73eff7; }
+
+#toast {
+  position: fixed;
+  left: 50%;
+  top: 22%;
+  transform: translateX(-50%);
+  font-size: 22px;
+  color: #ffcd75;
+  text-shadow: 3px 3px 0 #1a1c2c;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.6s;
+  pointer-events: none;
+}
+#toast small { display: block; font-size: 13px; color: #f4f4f4; margin-top: 6px; }
+#toast.show { opacity: 1; }
+
+#paused {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  font-size: 14px;
+  text-shadow: 2px 2px 0 #1a1c2c;
+  display: none;
+  pointer-events: none;
+}
+
+.hidden { display: none !important; }

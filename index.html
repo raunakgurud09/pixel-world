@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixel World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Silkscreen&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <canvas id="world"></canvas>
+
+  <div id="title">
+    <h1>PIXEL WORLD</h1>
+    <p class="blink">CLICK TO EXPLORE</p>
+    <div class="controls">
+      <span><b>WASD</b> MOVE</span><span><b>MOUSE</b> LOOK</span><span><b>SPACE</b> JUMP / RISE</span><span><b>SHIFT</b> FAST</span>
+      <span><b>F</b> FLY / WALK</span><span><b>C</b> CINEMATIC</span><span><b>T</b> HOLD: FAST TIME</span>
+      <span><b>1 2 3</b> PIXEL SIZE</span><span><b>H</b> HIDE HUD</span><span><b>N</b> NEW WORLD</span>
+    </div>
+  </div>
+
+  <div id="hud">
+    <div id="info"></div>
+    <div id="compass"></div>
+  </div>
+  <div id="toast"></div>
+  <div id="paused">CLICK TO RESUME</div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
