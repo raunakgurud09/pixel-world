@@ -4,6 +4,8 @@ An endless, pixelated 3D world to explore in the browser — built with three.js
 Walk or glide over procedurally generated land with forests, mountains, lakes,
 a full day/night cycle, fireflies, and rare landmarks to discover.
 
+**[Explore it in your browser →](https://raunakgurud09.github.io/pixel-world/)**
+
 ```bash
 npm install
 npm run dev      # open the printed localhost URL
